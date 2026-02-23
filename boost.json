@@ -1,0 +1,23 @@
+{
+    "agents": [
+        "cursor",
+        "opencode",
+        "claude_code",
+        "gemini",
+        "codex"
+    ],
+    "guidelines": true,
+    "herd_mcp": true,
+    "mcp": true,
+    "nightwatch_mcp": false,
+    "packages": [
+        "laravel/fortify"
+    ],
+    "sail": false,
+    "skills": [
+        "fluxui-development",
+        "livewire-development",
+        "pest-testing",
+        "developing-with-fortify"
+    ]
+}

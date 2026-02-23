@@ -1,0 +1,29 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
+
+class Card extends Model
+{
+    /** @use HasFactory<\Database\Factories\CardFactory> */
+    use HasFactory;
+
+    /**
+     * @var list<string>
+     */
+    protected $fillable = [
+        'board_list_id',
+        'title',
+        'description_markdown',
+        'description_json',
+        'position',
+    ];
+
+    public function boardList(): BelongsTo
+    {
+        return $this->belongsTo(BoardList::class);
+    }
+}
